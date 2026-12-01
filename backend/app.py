@@ -1,7 +1,5 @@
 """
 Flood Alert System - Flask REST API
-Author: Your Team Name
-Date: December 2025
 
 Run with: python app.py
 API will be available at: http://localhost:5000
