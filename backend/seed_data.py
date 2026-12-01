@@ -34,7 +34,10 @@ def seed_database():
         ('Karonga', 'Karonga', 61609, -9.9333, 33.9333),
         ('Mangochi', 'Mangochi', 51429, -14.4783, 35.2644),
         ('Salima', 'Salima', 37983, -13.7833, 34.4500),
-        ('Nkhotakota', 'Nkhotakota', 33150, -12.9167, 34.2833)
+        ('Nkhotakota', 'Nkhotakota', 33150, -12.9167, 34.2833),
+        ('Zomba', 'Zomba', 105013, -15.3875, 35.3188),
+        ('Dedza', 'Dedza', 15833, -14.3779, 34.3331),
+        ('Mzimba', 'Mzimba', 26500, -11.9000, 33.6000)
     ]
     
     for region in regions:
@@ -130,7 +133,7 @@ def seed_database():
     conn.commit()
     conn.close()
     
-    print("\n✅ Database seeded successfully!")
+    print("\nDatabase seeded successfully!")
     print(f"Database location: {Config.DB_PATH}")
 
 if __name__ == '__main__':
